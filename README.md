@@ -231,6 +231,5 @@ Python · OpenCV · PyTorch · scikit-learn · NumPy · pandas · Streamlit · A
 
 ---
 
-## 📄 License
-
-Add a license of your choice (e.g. MIT) before publishing.
+## 📄 Author
+Vadla Saikiran Achari
