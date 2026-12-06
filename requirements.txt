@@ -1,0 +1,8 @@
+opencv-python>=4.8,<5      # 4.x: ships Haar cascades + Caffe DNN loader (5.x removed both)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+joblib>=1.3
+streamlit>=1.50
+altair>=5.0
+torch>=2.0                 # only needed for the CNN; the KNN path works without it

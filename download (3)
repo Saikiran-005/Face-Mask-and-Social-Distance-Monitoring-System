@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+dataset/*
+!dataset/.gitkeep
+models/*
+!models/.gitkeep
+logs/*
+!logs/.gitkeep
